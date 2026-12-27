@@ -4,8 +4,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: postulo-apprise\n"
-"PO-Revision-Date: 2026-10-22 21:53+0000\n"
-"Last-Translator: Anonymous <noreply@weblate.org>\n"
+"PO-Revision-Date: 2026-12-23 14:33+0000\n"
+"Last-Translator: Tiago Águeda <tiago.agueda@tiagoagueda.com>\n"
 "Language-Team: Somali <https://translate.tiagoagueda.com/projects/postulo/plugin-apprise/so/>\n"
 "Language: so\n"
 "MIME-Version: 1.0\n"
@@ -17,92 +17,100 @@ msgstr ""
 #: src/postulo_apprise/notifier.py
 #, python-format
 msgid "%(service)s at %(host)s: %(error)s"
-msgstr ""
+msgstr "%(service)s ee %(host)s: %(error)s"
 
 #: src/postulo_apprise/notifier.py
-#, python-format
+#, fuzzy, python-format
 msgid "A connection holds at most %(count)d Apprise URL."
 msgid_plural "A connection holds at most %(count)d Apprise URLs."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Isku-xir wuxuu hayaa ugu badnaan %(count)d URL Apprise."
+msgstr[1] "Isku-xir wuxuu hayaa ugu badnaan %(count)d URL Apprise."
 
 #: src/postulo_apprise/services.py
+#, fuzzy
 msgid "Acts on the machine Postulo runs on, not on a service of yours, so it cannot be used."
-msgstr ""
+msgstr "Wuxuu ku shaqeeyaa mashiinka Postulo ku socdo, ma aha adeeg adiga kuu gaar ah, sidaa darteed lama isticmaali karo."
 
 #: src/postulo_apprise/notifier.py
 msgid "Apprise URLs"
-msgstr ""
+msgstr "URL-yada Apprise"
 
 #: src/postulo_apprise/notifier.py
 msgid "At least one Apprise URL is needed."
-msgstr ""
+msgstr "Ugu yaraan hal URL Apprise ayaa loo baahan yahay."
 
 #: src/postulo_apprise/notifier.py
+#, fuzzy
 msgid "At least one service refused the message."
-msgstr ""
+msgstr "Ugu yaraan hal adeeg ayaa diiday fariinta."
 
 #: src/postulo_apprise/notifier.py
-#, python-format
+#, fuzzy, python-format
 msgid "Delivered to %(count)d service."
 msgid_plural "Delivered to %(count)d services."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Waxaa la gaarsiiyay %(count)d adeeg."
+msgstr[1] "Waxaa la gaarsiiyay %(count)d adeeg."
 
 #: src/postulo_apprise/notifier.py
-#, python-format
+#, fuzzy, python-format
 msgid "Line %(line)d (%(scheme)s) acts on the machine Postulo runs on, not on a service of yours, so it cannot be used here."
-msgstr ""
+msgstr "Sadarka %(line)d (%(scheme)s) wuxuu ku shaqeeyaa mashiinka Postulo ku socdo, ma aha adeeg adiga kuu gaar ah, sidaa darteed halkan lagama isticmaali karo."
 
 #: src/postulo_apprise/notifier.py
-#, python-format
+#, fuzzy, python-format
 msgid "Line %(line)d asks for redirects to be followed; Postulo never follows one, so give the final address."
-msgstr ""
+msgstr "Sadarka %(line)d wuxuu codsanayaa in la raaco dib-u-hagid; Postulo weligii ma raaco mid, sidaa darteed bixi cinwaanka ugu dambeeya."
 
 #: src/postulo_apprise/notifier.py
-#, python-format
+#, fuzzy, python-format
 msgid "Line %(line)d is not an Apprise URL this version understands (%(scheme)s)."
-msgstr ""
+msgstr "Sadarka %(line)d ma aha URL Apprise oo fersiyadani fahmo (%(scheme)s)."
 
 #: src/postulo_apprise/notifier.py
-#, python-format
+#, fuzzy, python-format
 msgid "Line %(line)d names a file on the machine Postulo runs on (%(argument)s=). Give an https address instead."
-msgstr ""
+msgstr "Sadarka %(line)d wuxuu magacaabayaa fayl ku jira mashiinka Postulo ku socdo (%(argument)s=). Taa beddelkeeda bixi cinwaan https ah."
 
 #: src/postulo_apprise/services.py
+#, fuzzy
 msgid "Needs {packages}, which is not installed on this machine."
-msgstr ""
+msgstr "Wuxuu u baahan yahay {packages}, oo aan lagu rakibin mashiinkan."
 
 #: src/postulo_apprise/services.py
 msgid "Not available on this machine."
-msgstr ""
+msgstr "Laguma heli karo mashiinkan."
 
 #: src/postulo_apprise/notifier.py
+#, fuzzy
 msgid "One per line, in Apprise's form: tgram://bot-token/chat-id, ntfy://topic, discord://webhook-id/webhook-token, mailto://user:password@example.org, and any of the others Apprise lists. The credentials live inside the URL, so the whole field is stored encrypted and never shown again; the connections list shows only the name of each service and, for one on a server of your own, that server."
-msgstr ""
+msgstr "Mid sadar kasta, qaabka Apprise: tgram://bot-token/chat-id, ntfy://topic, discord://webhook-id/webhook-token, mailto://user:password@example.org, iyo mid kasta oo kale oo Apprise taxo. Aqoonsiga galitaanku wuxuu ku jiraa URL-ka gudihiisa, sidaa darteed goobta oo dhan waxaa lagu kaydiyaa qaab la sireeyay, weligeedna mar dambe lama muujiyo; liiska isku-xirradu wuxuu muujiyaa oo keliya magaca adeeg kasta iyo, mid ku jira seerfar adiga kuu gaar ah, seerfarkaas."
 
 #: src/postulo_apprise/notifier.py
+#, fuzzy
 msgid "Postulo can reach you here"
-msgstr ""
+msgstr "Postulo halkan ayuu kugu gaari karaa"
 
 #: src/postulo_apprise/notifier.py
+#, fuzzy
 msgid "Send Postulo's notifications through Apprise to Telegram, ntfy, Discord, Matrix, Gotify, Pushover, Signal, email and well over a hundred other services. Each is named by one address, which holds its credential and is stored encrypted."
-msgstr ""
+msgstr "Ku dir ogeysiisyada Postulo adigoo adeegsanaya Apprise una diraya Telegram, ntfy, Discord, Matrix, Gotify, Pushover, Signal, iimayl iyo in ka badan boqol adeeg oo kale. Mid kasta waxaa lagu magacaabaa hal cinwaan, oo haya aqoonsigiisa galitaanka, waxaana lagu kaydiyaa qaab la sireeyay."
 
 #: src/postulo_apprise/notifier.py
-#, python-format
+#, fuzzy, python-format
 msgid "Switched off on this instance: %(services)s. An administrator can switch it on."
-msgstr ""
+msgstr "Waa laga damiyay seerfarkan: %(services)s. Maamule ayaa daari kara."
 
 #: src/postulo_apprise/notifier.py
-#, python-format
+#, fuzzy, python-format
 msgid "The services did not answer within %(seconds)d seconds."
-msgstr ""
+msgstr "Adeegyadu kama jawaabin %(seconds)d ilbiriqsi gudahood."
 
 #: src/postulo_apprise/notifier.py
+#, fuzzy
 msgid "Third-party notifications via Apprise"
-msgstr ""
+msgstr "Ogeysiisyo dhinac saddexaad ah oo loo maro Apprise"
 
 #: src/postulo_apprise/notifier.py
+#, fuzzy
 msgid "This is the test message from your Apprise connection. Reminders and captures will arrive the same way."
-msgstr ""
+msgstr "Kani waa fariinta tijaabada ee isku-xirkaaga Apprise. Xusuusinnada iyo qabashooyinku sidan oo kale ayay u iman doonaan."

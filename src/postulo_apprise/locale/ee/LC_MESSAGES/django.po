@@ -4,8 +4,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: postulo-apprise\n"
-"PO-Revision-Date: 2026-10-22 21:53+0000\n"
-"Last-Translator: Anonymous <noreply@weblate.org>\n"
+"PO-Revision-Date: 2026-12-26 08:06+0000\n"
+"Last-Translator: Tiago Águeda <tiago.agueda@tiagoagueda.com>\n"
 "Language-Team: Ewe <https://translate.tiagoagueda.com/projects/postulo/plugin-apprise/ee/>\n"
 "Language: ee\n"
 "MIME-Version: 1.0\n"
@@ -17,92 +17,98 @@ msgstr ""
 #: src/postulo_apprise/notifier.py
 #, python-format
 msgid "%(service)s at %(host)s: %(error)s"
-msgstr ""
+msgstr "%(service)s le %(host)s: %(error)s"
 
 #: src/postulo_apprise/notifier.py
-#, python-format
+#, fuzzy, python-format
 msgid "A connection holds at most %(count)d Apprise URL."
 msgid_plural "A connection holds at most %(count)d Apprise URLs."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Kadodo ɖeka ate ŋu alé Apprise URL %(count)d, mewu nenema o."
+msgstr[1] "Kadodo ɖeka ate ŋu alé Apprise URL %(count)d, mewu nenema o."
 
 #: src/postulo_apprise/services.py
+#, fuzzy
 msgid "Acts on the machine Postulo runs on, not on a service of yours, so it cannot be used."
-msgstr ""
+msgstr "Ewɔa dɔ ɖe mɔ̃ si dzi Postulo le dzi, ke menye ɖe wò subɔsubɔdɔ aɖe dzi o, eya ta womate ŋu azãe o."
 
 #: src/postulo_apprise/notifier.py
 msgid "Apprise URLs"
-msgstr ""
+msgstr "Apprise URL-wo"
 
 #: src/postulo_apprise/notifier.py
 msgid "At least one Apprise URL is needed."
-msgstr ""
+msgstr "Ehiã Apprise URL ɖeka ya teti."
 
 #: src/postulo_apprise/notifier.py
 msgid "At least one service refused the message."
-msgstr ""
+msgstr "Subɔsubɔdɔ ɖeka ya teti gbe gbedeasia."
 
 #: src/postulo_apprise/notifier.py
-#, python-format
+#, fuzzy, python-format
 msgid "Delivered to %(count)d service."
 msgid_plural "Delivered to %(count)d services."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Woɖoe ɖe subɔsubɔdɔ %(count)d."
+msgstr[1] "Woɖoe ɖe subɔsubɔdɔ %(count)d."
 
 #: src/postulo_apprise/notifier.py
-#, python-format
+#, fuzzy, python-format
 msgid "Line %(line)d (%(scheme)s) acts on the machine Postulo runs on, not on a service of yours, so it cannot be used here."
-msgstr ""
+msgstr "Fli %(line)d (%(scheme)s) wɔa dɔ ɖe mɔ̃ si dzi Postulo le dzi, ke menye ɖe wò subɔsubɔdɔ aɖe dzi o, eya ta womate ŋu azãe le afi sia o."
 
 #: src/postulo_apprise/notifier.py
-#, python-format
+#, fuzzy, python-format
 msgid "Line %(line)d asks for redirects to be followed; Postulo never follows one, so give the final address."
-msgstr ""
+msgstr "Fli %(line)d bia be woakplɔ redirect-wo ɖo; Postulo mekplɔa ɖeke ɖo gbeɖe o, eya ta na adrɛs mamlɛtɔa."
 
 #: src/postulo_apprise/notifier.py
-#, python-format
+#, fuzzy, python-format
 msgid "Line %(line)d is not an Apprise URL this version understands (%(scheme)s)."
-msgstr ""
+msgstr "Fli %(line)d menye Apprise URL si version sia se egɔme o (%(scheme)s)."
 
 #: src/postulo_apprise/notifier.py
-#, python-format
+#, fuzzy, python-format
 msgid "Line %(line)d names a file on the machine Postulo runs on (%(argument)s=). Give an https address instead."
-msgstr ""
+msgstr "Fli %(line)d yɔ faɛl aɖe si le mɔ̃ si dzi Postulo le (%(argument)s=). Na https adrɛs boŋ."
 
 #: src/postulo_apprise/services.py
+#, fuzzy
 msgid "Needs {packages}, which is not installed on this machine."
-msgstr ""
+msgstr "Ehiã {packages}, si wome-install ɖe mɔ̃ sia dzi o."
 
 #: src/postulo_apprise/services.py
 msgid "Not available on this machine."
-msgstr ""
+msgstr "Mele mɔ̃ sia dzi o."
 
 #: src/postulo_apprise/notifier.py
+#, fuzzy
 msgid "One per line, in Apprise's form: tgram://bot-token/chat-id, ntfy://topic, discord://webhook-id/webhook-token, mailto://user:password@example.org, and any of the others Apprise lists. The credentials live inside the URL, so the whole field is stored encrypted and never shown again; the connections list shows only the name of each service and, for one on a server of your own, that server."
-msgstr ""
+msgstr "Ɖeka le fli ɖe sia ɖe dzi, le Apprise ƒe nuŋlɔɖoɖo nu: tgram://bot-token/chat-id, ntfy://topic, discord://webhook-id/webhook-token, mailto://user:password@example.org, kple bubu ɖe sia ɖe si Apprise ŋlɔ ɖe lisi me. Nu ɣaɣlawo le URL la me, eya ta wotsɔ encryption ɣla ŋɔŋlɔƒe bliboa hedzranɛ ɖo eye womegaɖenɛ fiana gbeɖe o; kadodowo ƒe lisia ɖea subɔsubɔdɔ ɖe sia ɖe ƒe ŋkɔ ko fiana, eye ne ele wò ŋutɔ wò server dzi la, server ma hã."
 
 #: src/postulo_apprise/notifier.py
 msgid "Postulo can reach you here"
-msgstr ""
+msgstr "Postulo ate ŋu aɖo gbɔwò le afi sia"
 
 #: src/postulo_apprise/notifier.py
+#, fuzzy
 msgid "Send Postulo's notifications through Apprise to Telegram, ntfy, Discord, Matrix, Gotify, Pushover, Signal, email and well over a hundred other services. Each is named by one address, which holds its credential and is stored encrypted."
-msgstr ""
+msgstr "Ɖo Postulo ƒe nyanyananawo ɖa to Apprise dzi ɖe Telegram, ntfy, Discord, Matrix, Gotify, Pushover, Signal, email kple subɔsubɔdɔ bubu siwo wu alafa ɖeka. Adrɛs ɖeka ye yɔa wo dometɔ ɖe sia ɖe, eye nu ɣaɣla la le eme, eye wotsɔa encryption ɣlanɛ hedzranɛ ɖo."
 
 #: src/postulo_apprise/notifier.py
-#, python-format
+#, fuzzy, python-format
 msgid "Switched off on this instance: %(services)s. An administrator can switch it on."
-msgstr ""
+msgstr "Wotsii le Postulo sia dzi: %(services)s. Dzikpɔla ate ŋu aʋui."
 
 #: src/postulo_apprise/notifier.py
-#, python-format
+#, fuzzy, python-format
 msgid "The services did not answer within %(seconds)d seconds."
-msgstr ""
+msgstr "Subɔsubɔdɔawo meɖo eŋu le sekend %(seconds)d me o."
 
 #: src/postulo_apprise/notifier.py
+#, fuzzy
 msgid "Third-party notifications via Apprise"
-msgstr ""
+msgstr "Ame bubuwo ƒe nyanyananawo to Apprise dzi"
 
 #: src/postulo_apprise/notifier.py
+#, fuzzy
 msgid "This is the test message from your Apprise connection. Reminders and captures will arrive the same way."
-msgstr ""
+msgstr "Esiae nye dodokpɔ gbedeasi tso wò Apprise kadodoa me. Ŋkuɖodzinyawo kple dɔboblododo siwo wolé la ava to mɔ sia ke dzi."

@@ -4,8 +4,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: postulo-apprise\n"
-"PO-Revision-Date: 2026-10-22 21:53+0000\n"
-"Last-Translator: Anonymous <noreply@weblate.org>\n"
+"PO-Revision-Date: 2026-12-26 00:18+0000\n"
+"Last-Translator: Tiago Águeda <tiago.agueda@tiagoagueda.com>\n"
 "Language-Team: Tigrinya <https://translate.tiagoagueda.com/projects/postulo/plugin-apprise/ti/>\n"
 "Language: ti\n"
 "MIME-Version: 1.0\n"
@@ -17,92 +17,96 @@ msgstr ""
 #: src/postulo_apprise/notifier.py
 #, python-format
 msgid "%(service)s at %(host)s: %(error)s"
-msgstr ""
+msgstr "%(service)s ኣብ %(host)s: %(error)s"
 
 #: src/postulo_apprise/notifier.py
 #, python-format
 msgid "A connection holds at most %(count)d Apprise URL."
 msgid_plural "A connection holds at most %(count)d Apprise URLs."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "ሓደ ምትእስሳር ብዝበዝሐ %(count)d URL Apprise ይሕዝ።"
+msgstr[1] "ሓደ ምትእስሳር ብዝበዝሐ %(count)d URL Apprise ይሕዝ።"
 
 #: src/postulo_apprise/services.py
+#, fuzzy
 msgid "Acts on the machine Postulo runs on, not on a service of yours, so it cannot be used."
-msgstr ""
+msgstr "ኣብቲ Postulo ዝሰርሓሉ ማሽን እምበር ኣብ ናትኩም ኣገልግሎት ስለ ዘይሰርሕ፣ ክትጥቀሙሉ ኣይከኣልን።"
 
 #: src/postulo_apprise/notifier.py
 msgid "Apprise URLs"
-msgstr ""
+msgstr "ኣድራሻታት Apprise (URL)"
 
 #: src/postulo_apprise/notifier.py
 msgid "At least one Apprise URL is needed."
-msgstr ""
+msgstr "ብውሑዱ ሓደ URL Apprise የድሊ።"
 
 #: src/postulo_apprise/notifier.py
 msgid "At least one service refused the message."
-msgstr ""
+msgstr "ብውሑዱ ሓደ ኣገልግሎት ነቲ መልእኽቲ ነጺጉዎ።"
 
 #: src/postulo_apprise/notifier.py
 #, python-format
 msgid "Delivered to %(count)d service."
 msgid_plural "Delivered to %(count)d services."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "ናብ %(count)d ኣገልግሎት በጺሑ።"
+msgstr[1] "ናብ %(count)d ኣገልግሎታት በጺሑ።"
 
 #: src/postulo_apprise/notifier.py
-#, python-format
+#, fuzzy, python-format
 msgid "Line %(line)d (%(scheme)s) acts on the machine Postulo runs on, not on a service of yours, so it cannot be used here."
-msgstr ""
+msgstr "መስመር %(line)d (%(scheme)s) ኣብቲ Postulo ዝሰርሓሉ ማሽን እምበር ኣብ ናትኩም ኣገልግሎት ስለ ዘይሰርሕ፣ ኣብዚ ክትጥቀሙሉ ኣይከኣልን።"
 
 #: src/postulo_apprise/notifier.py
-#, python-format
+#, fuzzy, python-format
 msgid "Line %(line)d asks for redirects to be followed; Postulo never follows one, so give the final address."
-msgstr ""
+msgstr "መስመር %(line)d ናብ ካልእ ኣድራሻ ምምራሕ ክስዓብ ይሓትት፤ Postulo ግን ፈጺሙ ስለ ዘይስዕብ፣ ነቲ ናይ መወዳእታ ኣድራሻ ሃቡ።"
 
 #: src/postulo_apprise/notifier.py
 #, python-format
 msgid "Line %(line)d is not an Apprise URL this version understands (%(scheme)s)."
-msgstr ""
+msgstr "መስመር %(line)d እዚ ቨርዥን ዝርድኦ URL Apprise ኣይኮነን (%(scheme)s)።"
 
 #: src/postulo_apprise/notifier.py
 #, python-format
 msgid "Line %(line)d names a file on the machine Postulo runs on (%(argument)s=). Give an https address instead."
-msgstr ""
+msgstr "መስመር %(line)d ኣብቲ Postulo ዝሰርሓሉ ማሽን ዘሎ ፋይል ይጠቅስ (%(argument)s=)። ኣብ ክንድኡ ኣድራሻ https ሃቡ።"
 
 #: src/postulo_apprise/services.py
 msgid "Needs {packages}, which is not installed on this machine."
-msgstr ""
+msgstr "{packages} የድልዮ፣ እዚ ድማ ኣብዚ ማሽን ኣይተተኽለን።"
 
 #: src/postulo_apprise/services.py
 msgid "Not available on this machine."
-msgstr ""
+msgstr "ኣብዚ ማሽን የለን።"
 
 #: src/postulo_apprise/notifier.py
+#, fuzzy
 msgid "One per line, in Apprise's form: tgram://bot-token/chat-id, ntfy://topic, discord://webhook-id/webhook-token, mailto://user:password@example.org, and any of the others Apprise lists. The credentials live inside the URL, so the whole field is stored encrypted and never shown again; the connections list shows only the name of each service and, for one on a server of your own, that server."
-msgstr ""
+msgstr "ኣብ ነፍሲ ወከፍ መስመር ሓደ፣ ብቅርጺ Apprise: tgram://bot-token/chat-id፣ ntfy://topic፣ discord://webhook-id/webhook-token፣ mailto://user:password@example.org፣ ከምኡ’ውን ዝኾነ ካብቶም ካልኦት Apprise ዝዝርዝሮም። መረጋገጺ ሓበሬታ ኣብ ውሽጢ እቲ URL ስለ ዘሎ፣ እቲ ምሉእ ዓውዲ ተመስጢሩ ይዕቀብ፣ ፈጺሙ እውን ደጊሙ ኣይርአን፤ እቲ ዝርዝር ምትእስሳራት ስም ነፍሲ ወከፍ ኣገልግሎት ጥራይ የርኢ፣ ኣብ ናትኩም ሰርቨር ንዘሎ ድማ ነቲ ሰርቨር።"
 
 #: src/postulo_apprise/notifier.py
 msgid "Postulo can reach you here"
-msgstr ""
+msgstr "Postulo ኣብዚ ክረኽበኩም ይኽእል እዩ"
 
 #: src/postulo_apprise/notifier.py
+#, fuzzy
 msgid "Send Postulo's notifications through Apprise to Telegram, ntfy, Discord, Matrix, Gotify, Pushover, Signal, email and well over a hundred other services. Each is named by one address, which holds its credential and is stored encrypted."
-msgstr ""
+msgstr "መፍለጢታት Postulo ብApprise ናብ Telegram፣ ntfy፣ Discord፣ Matrix፣ Gotify፣ Pushover፣ Signal፣ ኢመይልን ካብ ሚእቲ ንላዕሊ ካልኦት ኣገልግሎታትን ልኣኹ። ነፍሲ ወከፎም ብሓደ ኣድራሻ ይጽውዑ፣ እቲ ኣድራሻ መረጋገጺ ሓበሬታኡ ይሕዝ፣ ተመስጢሩ ድማ ይዕቀብ።"
 
 #: src/postulo_apprise/notifier.py
 #, python-format
 msgid "Switched off on this instance: %(services)s. An administrator can switch it on."
-msgstr ""
+msgstr "ኣብዚ ሰርቨር ጠፊኡ እዩ: %(services)s። ሓደ ኣመሓዳሪ ክውልዖ ይኽእል እዩ።"
 
 #: src/postulo_apprise/notifier.py
 #, python-format
 msgid "The services did not answer within %(seconds)d seconds."
-msgstr ""
+msgstr "እቶም ኣገልግሎታት ኣብ ውሽጢ %(seconds)d ካልኢታት መልሲ ኣይሃቡን።"
 
 #: src/postulo_apprise/notifier.py
 msgid "Third-party notifications via Apprise"
-msgstr ""
+msgstr "መፍለጢታት ሳልሳይ ወገን ብመንገዲ Apprise"
 
 #: src/postulo_apprise/notifier.py
+#, fuzzy
 msgid "This is the test message from your Apprise connection. Reminders and captures will arrive the same way."
-msgstr ""
+msgstr "እዚ ካብ ምትእስሳር Apprise ናትኩም ዝመጸ መልእኽቲ ፈተነ እዩ። መዘኻኸሪታትን ዝተታሕዙ ገጻትን ብተመሳሳሊ መንገዲ ክመጹ እዮም።"

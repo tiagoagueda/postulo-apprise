@@ -4,107 +4,107 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: postulo-apprise\n"
-"PO-Revision-Date: 2026-12-26 19:30+0000\n"
-"Last-Translator: Postulo contributors\n"
-"Language-Team: русский\n"
+"PO-Revision-Date: 2026-12-27 07:54+0000\n"
+"Last-Translator: Tiago Águeda <tiago.agueda@tiagoagueda.com>\n"
+"Language-Team: Russian <https://translate.tiagoagueda.com/projects/postulo/plugin-apprise/ru/>\n"
 "Language: ru\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+"Plural-Forms: nplurals=3; plural=n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2;\n"
 "X-Generator: postulo-messages\n"
 
 #: src/postulo_apprise/notifier.py
 #, python-format
 msgid "%(service)s at %(host)s: %(error)s"
-msgstr ""
+msgstr "%(service)s, %(host)s: %(error)s"
 
 #: src/postulo_apprise/notifier.py
 #, python-format
 msgid "A connection holds at most %(count)d Apprise URL."
 msgid_plural "A connection holds at most %(count)d Apprise URLs."
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "Подключение может содержать не более %(count)d URL-адреса Apprise."
+msgstr[1] "Подключение может содержать не более %(count)d URL-адресов Apprise."
+msgstr[2] "Подключение может содержать не более %(count)d URL-адресов Apprise."
 
 #: src/postulo_apprise/services.py
 msgid "Acts on the machine Postulo runs on, not on a service of yours, so it cannot be used."
-msgstr ""
+msgstr "Действует на компьютере, где работает Postulo, а не в вашем сервисе, поэтому использовать нельзя."
 
 #: src/postulo_apprise/notifier.py
 msgid "Apprise URLs"
-msgstr ""
+msgstr "URL-адреса Apprise"
 
 #: src/postulo_apprise/notifier.py
 msgid "At least one Apprise URL is needed."
-msgstr ""
+msgstr "Нужен хотя бы один URL-адрес Apprise."
 
 #: src/postulo_apprise/notifier.py
 msgid "At least one service refused the message."
-msgstr ""
+msgstr "Как минимум один сервис отклонил сообщение."
 
 #: src/postulo_apprise/notifier.py
 #, python-format
 msgid "Delivered to %(count)d service."
 msgid_plural "Delivered to %(count)d services."
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "Доставлено в %(count)d сервис."
+msgstr[1] "Доставлено в %(count)d сервиса."
+msgstr[2] "Доставлено в %(count)d сервисов."
 
 #: src/postulo_apprise/notifier.py
 #, python-format
 msgid "Line %(line)d (%(scheme)s) acts on the machine Postulo runs on, not on a service of yours, so it cannot be used here."
-msgstr ""
+msgstr "Строка %(line)d (%(scheme)s) действует на компьютере, где работает Postulo, а не в вашем сервисе, поэтому здесь её использовать нельзя."
 
 #: src/postulo_apprise/notifier.py
 #, python-format
 msgid "Line %(line)d asks for redirects to be followed; Postulo never follows one, so give the final address."
-msgstr ""
+msgstr "Строка %(line)d требует следовать перенаправлениям; Postulo никогда этого не делает, поэтому укажите конечный адрес."
 
 #: src/postulo_apprise/notifier.py
 #, python-format
 msgid "Line %(line)d is not an Apprise URL this version understands (%(scheme)s)."
-msgstr ""
+msgstr "Строка %(line)d — не URL-адрес Apprise, который понимает эта версия (%(scheme)s)."
 
 #: src/postulo_apprise/notifier.py
 #, python-format
 msgid "Line %(line)d names a file on the machine Postulo runs on (%(argument)s=). Give an https address instead."
-msgstr ""
+msgstr "В строке %(line)d указан файл на компьютере, где работает Postulo (%(argument)s=). Укажите вместо него адрес https."
 
 #: src/postulo_apprise/services.py
 msgid "Needs {packages}, which is not installed on this machine."
-msgstr ""
+msgstr "На этом компьютере не установлено необходимое: {packages}."
 
 #: src/postulo_apprise/services.py
 msgid "Not available on this machine."
-msgstr ""
+msgstr "Недоступно на этом компьютере."
 
 #: src/postulo_apprise/notifier.py
 msgid "One per line, in Apprise's form: tgram://bot-token/chat-id, ntfy://topic, discord://webhook-id/webhook-token, mailto://user:password@example.org, and any of the others Apprise lists. The credentials live inside the URL, so the whole field is stored encrypted and never shown again; the connections list shows only the name of each service and, for one on a server of your own, that server."
-msgstr ""
+msgstr "По одному в строке, в формате Apprise: tgram://bot-token/chat-id, ntfy://topic, discord://webhook-id/webhook-token, mailto://user:password@example.org и любые другие из списка Apprise. Учётные данные находятся внутри URL-адреса, поэтому всё поле хранится в зашифрованном виде и больше не показывается; в списке подключений видны только название каждого сервиса и, если он работает на вашем собственном сервере, этот сервер."
 
 #: src/postulo_apprise/notifier.py
 msgid "Postulo can reach you here"
-msgstr ""
+msgstr "Postulo может связаться с вами здесь"
 
 #: src/postulo_apprise/notifier.py
 msgid "Send Postulo's notifications through Apprise to Telegram, ntfy, Discord, Matrix, Gotify, Pushover, Signal, email and well over a hundred other services. Each is named by one address, which holds its credential and is stored encrypted."
-msgstr ""
+msgstr "Отправляйте уведомления Postulo через Apprise в Telegram, ntfy, Discord, Matrix, Gotify, Pushover, Signal, на электронную почту и в сотню с лишним других сервисов. Каждый задаётся одним адресом, который содержит его учётные данные и хранится в зашифрованном виде."
 
 #: src/postulo_apprise/notifier.py
 #, python-format
 msgid "Switched off on this instance: %(services)s. An administrator can switch it on."
-msgstr ""
+msgstr "На этом экземпляре выключено: %(services)s. Включить может администратор."
 
 #: src/postulo_apprise/notifier.py
 #, python-format
 msgid "The services did not answer within %(seconds)d seconds."
-msgstr ""
+msgstr "Сервисы не ответили за %(seconds)d секунд."
 
 #: src/postulo_apprise/notifier.py
 msgid "Third-party notifications via Apprise"
-msgstr ""
+msgstr "Сторонние уведомления через Apprise"
 
 #: src/postulo_apprise/notifier.py
 msgid "This is the test message from your Apprise connection. Reminders and captures will arrive the same way."
-msgstr ""
+msgstr "Это проверочное сообщение от вашего подключения Apprise. Напоминания и захваты будут приходить так же."

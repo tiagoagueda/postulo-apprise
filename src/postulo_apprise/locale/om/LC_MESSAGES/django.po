@@ -4,8 +4,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: postulo-apprise\n"
-"PO-Revision-Date: 2026-10-22 21:53+0000\n"
-"Last-Translator: Anonymous <noreply@weblate.org>\n"
+"PO-Revision-Date: 2026-12-25 17:47+0000\n"
+"Last-Translator: Tiago Águeda <tiago.agueda@tiagoagueda.com>\n"
 "Language-Team: Oromo <https://translate.tiagoagueda.com/projects/postulo/plugin-apprise/om/>\n"
 "Language: om\n"
 "MIME-Version: 1.0\n"
@@ -17,92 +17,95 @@ msgstr ""
 #: src/postulo_apprise/notifier.py
 #, python-format
 msgid "%(service)s at %(host)s: %(error)s"
-msgstr ""
+msgstr "%(service)s, %(host)s irratti: %(error)s"
 
 #: src/postulo_apprise/notifier.py
 #, python-format
 msgid "A connection holds at most %(count)d Apprise URL."
 msgid_plural "A connection holds at most %(count)d Apprise URLs."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Walqabsiisni tokko yoo baay’ate URL Apprise %(count)d qabata."
+msgstr[1] "Walqabsiisni tokko yoo baay’ate URL Apprise %(count)d qabata."
 
 #: src/postulo_apprise/services.py
 msgid "Acts on the machine Postulo runs on, not on a service of yours, so it cannot be used."
-msgstr ""
+msgstr "Maashinii Postulo irra hojjetu irratti hojjeta malee tajaajila kee irratti miti; kanaaf fayyadamuun hin danda’amu."
 
 #: src/postulo_apprise/notifier.py
+#, fuzzy
 msgid "Apprise URLs"
-msgstr ""
+msgstr "URL-wwan Apprise"
 
 #: src/postulo_apprise/notifier.py
 msgid "At least one Apprise URL is needed."
-msgstr ""
+msgstr "Yoo xiqqaate URL Apprise tokko barbaachisa."
 
 #: src/postulo_apprise/notifier.py
 msgid "At least one service refused the message."
-msgstr ""
+msgstr "Yoo xiqqaate tajaajilli tokko ergicha dideera."
 
 #: src/postulo_apprise/notifier.py
 #, python-format
 msgid "Delivered to %(count)d service."
 msgid_plural "Delivered to %(count)d services."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Tajaajila %(count)d dhaaf dhiyaateera."
+msgstr[1] "Tajaajila %(count)d dhaaf dhiyaateera."
 
 #: src/postulo_apprise/notifier.py
 #, python-format
 msgid "Line %(line)d (%(scheme)s) acts on the machine Postulo runs on, not on a service of yours, so it cannot be used here."
-msgstr ""
+msgstr "Sararri %(line)d (%(scheme)s) maashinii Postulo irra hojjetu irratti hojjeta malee tajaajila kee irratti miti; kanaaf asitti fayyadamuun hin danda’amu."
 
 #: src/postulo_apprise/notifier.py
-#, python-format
+#, fuzzy, python-format
 msgid "Line %(line)d asks for redirects to be followed; Postulo never follows one, so give the final address."
-msgstr ""
+msgstr "Sararri %(line)d dabarsawwan gara teessoo biraatti geessan akka hordofaman gaafata; Postulo gonkumaa hin hordofu; kanaaf teessoo isa dhumaa kenni."
 
 #: src/postulo_apprise/notifier.py
 #, python-format
 msgid "Line %(line)d is not an Apprise URL this version understands (%(scheme)s)."
-msgstr ""
+msgstr "Sararri %(line)d URL Apprise veershiniin kun hubatu miti (%(scheme)s)."
 
 #: src/postulo_apprise/notifier.py
 #, python-format
 msgid "Line %(line)d names a file on the machine Postulo runs on (%(argument)s=). Give an https address instead."
-msgstr ""
+msgstr "Sararri %(line)d faayilii maashinii Postulo irra hojjetu irra jiru maqaa dhaha (%(argument)s=). Bakka isaa teessoo https kenni."
 
 #: src/postulo_apprise/services.py
 msgid "Needs {packages}, which is not installed on this machine."
-msgstr ""
+msgstr "{packages} barbaada; kun immoo maashinii kana irratti hin fe’amne."
 
 #: src/postulo_apprise/services.py
 msgid "Not available on this machine."
-msgstr ""
+msgstr "Maashinii kana irratti hin argamu."
 
 #: src/postulo_apprise/notifier.py
+#, fuzzy
 msgid "One per line, in Apprise's form: tgram://bot-token/chat-id, ntfy://topic, discord://webhook-id/webhook-token, mailto://user:password@example.org, and any of the others Apprise lists. The credentials live inside the URL, so the whole field is stored encrypted and never shown again; the connections list shows only the name of each service and, for one on a server of your own, that server."
-msgstr ""
+msgstr "Sarara tokkotti tokko, akkaataa Apprise tti: tgram://bot-token/chat-id, ntfy://topic, discord://webhook-id/webhook-token, mailto://user:password@example.org, akkasumas kan biraa Apprise tarreessu kamiyyuu. Ragaaleen seensaa URL keessa waan jiraniif, dirreen guutuun icciitaa’ee olkaa’ama, lammatas hin agarsiifamu; tarreeffamni walqabsiisotaa maqaa tajaajila tokkoon tokkoon isaa fi, kan sarvarii kee irra jiruuf, sarvarii sana qofa agarsiisa."
 
 #: src/postulo_apprise/notifier.py
 msgid "Postulo can reach you here"
-msgstr ""
+msgstr "Postulo asitti si qunnamuu danda’a"
 
 #: src/postulo_apprise/notifier.py
+#, fuzzy
 msgid "Send Postulo's notifications through Apprise to Telegram, ntfy, Discord, Matrix, Gotify, Pushover, Signal, email and well over a hundred other services. Each is named by one address, which holds its credential and is stored encrypted."
-msgstr ""
+msgstr "Hubachiisota Postulo karaa Apprise gara Telegram, ntfy, Discord, Matrix, Gotify, Pushover, Signal, imeelii fi tajaajiloota biroo dhibba tokkoo oliitti ergi. Tokkoon tokkoon isaa teessoo tokkoon waamama; teessoon sunis ragaa seensaa isaa qaba, icciitaa’ees olkaa’ama."
 
 #: src/postulo_apprise/notifier.py
 #, python-format
 msgid "Switched off on this instance: %(services)s. An administrator can switch it on."
-msgstr ""
+msgstr "Postulo kana irratti kan dhaamsaman: %(services)s. Bulchaan dandeessisuu danda’a."
 
 #: src/postulo_apprise/notifier.py
 #, python-format
 msgid "The services did not answer within %(seconds)d seconds."
-msgstr ""
+msgstr "Tajaajiloonni sekondii %(seconds)d keessatti deebii hin kennine."
 
 #: src/postulo_apprise/notifier.py
 msgid "Third-party notifications via Apprise"
-msgstr ""
+msgstr "Hubachiisota qaama sadaffaa karaa Apprise"
 
 #: src/postulo_apprise/notifier.py
 msgid "This is the test message from your Apprise connection. Reminders and captures will arrive the same way."
-msgstr ""
+msgstr "Kun ergaa yaalii walqabsiisa Apprise keetii irraa ti. Yaadachiisonnii fi waraabbiiwwan karuma kanaan dhufu."

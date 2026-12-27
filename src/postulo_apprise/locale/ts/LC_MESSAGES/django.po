@@ -4,8 +4,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: postulo-apprise\n"
-"PO-Revision-Date: 2026-10-22 21:53+0000\n"
-"Last-Translator: Anonymous <noreply@weblate.org>\n"
+"PO-Revision-Date: 2026-12-26 00:18+0000\n"
+"Last-Translator: Tiago Águeda <tiago.agueda@tiagoagueda.com>\n"
 "Language-Team: Tsonga <https://translate.tiagoagueda.com/projects/postulo/plugin-apprise/ts/>\n"
 "Language: ts\n"
 "MIME-Version: 1.0\n"
@@ -17,92 +17,97 @@ msgstr ""
 #: src/postulo_apprise/notifier.py
 #, python-format
 msgid "%(service)s at %(host)s: %(error)s"
-msgstr ""
+msgstr "%(service)s eka %(host)s: %(error)s"
 
 #: src/postulo_apprise/notifier.py
 #, python-format
 msgid "A connection holds at most %(count)d Apprise URL."
 msgid_plural "A connection holds at most %(count)d Apprise URLs."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Xihlanganisi xi khoma URL ya Apprise yi nga hundzi %(count)d."
+msgstr[1] "Xihlanganisi xi khoma ti-URL ta Apprise ti nga hundzi %(count)d."
 
 #: src/postulo_apprise/services.py
+#, fuzzy
 msgid "Acts on the machine Postulo runs on, not on a service of yours, so it cannot be used."
-msgstr ""
+msgstr "Yi tirha eka muchini lowu Postulo yi tirhaka eka wona, ku nga ri eka vukorhokeri bya wena, hikwalaho a yi nge tirhisiwi."
 
 #: src/postulo_apprise/notifier.py
 msgid "Apprise URLs"
-msgstr ""
+msgstr "Ti-URL ta Apprise"
 
 #: src/postulo_apprise/notifier.py
 msgid "At least one Apprise URL is needed."
-msgstr ""
+msgstr "Ku laveka URL ya Apprise yi nga ri yin'we."
 
 #: src/postulo_apprise/notifier.py
+#, fuzzy
 msgid "At least one service refused the message."
-msgstr ""
+msgstr "Vukorhokeri byi nga ri byin'we byi arile hungu."
 
 #: src/postulo_apprise/notifier.py
-#, python-format
+#, fuzzy, python-format
 msgid "Delivered to %(count)d service."
 msgid_plural "Delivered to %(count)d services."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Swi yisiwile eka vukorhokeri %(count)d."
+msgstr[1] "Swi yisiwile eka vukorhokeri bya %(count)d."
 
 #: src/postulo_apprise/notifier.py
-#, python-format
+#, fuzzy, python-format
 msgid "Line %(line)d (%(scheme)s) acts on the machine Postulo runs on, not on a service of yours, so it cannot be used here."
-msgstr ""
+msgstr "Ntila wa %(line)d (%(scheme)s) wu tirha eka muchini lowu Postulo yi tirhaka eka wona, ku nga ri eka vukorhokeri bya wena, hikwalaho a wu nge tirhisiwi laha."
 
 #: src/postulo_apprise/notifier.py
-#, python-format
+#, fuzzy, python-format
 msgid "Line %(line)d asks for redirects to be followed; Postulo never follows one, so give the final address."
-msgstr ""
+msgstr "Ntila wa %(line)d wu kombela leswaku ku landzeriwa ku hundziseriwa kun'wana; Postulo a yi ku landzeli na siku na rin'we, hikwalaho nyika adirese yo hetelela."
 
 #: src/postulo_apprise/notifier.py
-#, python-format
+#, fuzzy, python-format
 msgid "Line %(line)d is not an Apprise URL this version understands (%(scheme)s)."
-msgstr ""
+msgstr "Ntila wa %(line)d a hi URL ya Apprise leyi vhexini leyi yi yi twisisaka (%(scheme)s)."
 
 #: src/postulo_apprise/notifier.py
-#, python-format
+#, fuzzy, python-format
 msgid "Line %(line)d names a file on the machine Postulo runs on (%(argument)s=). Give an https address instead."
-msgstr ""
+msgstr "Ntila wa %(line)d wu vula fayili leyi nga eka muchini lowu Postulo yi tirhaka eka wona (%(argument)s=). Ematshan'wini ya sweswo nyika adirese ya https."
 
 #: src/postulo_apprise/services.py
 msgid "Needs {packages}, which is not installed on this machine."
-msgstr ""
+msgstr "Yi lava {packages}, leyi nga simekiwangiki eka muchini lowu."
 
 #: src/postulo_apprise/services.py
 msgid "Not available on this machine."
-msgstr ""
+msgstr "A yi kumeki eka muchini lowu."
 
 #: src/postulo_apprise/notifier.py
+#, fuzzy
 msgid "One per line, in Apprise's form: tgram://bot-token/chat-id, ntfy://topic, discord://webhook-id/webhook-token, mailto://user:password@example.org, and any of the others Apprise lists. The credentials live inside the URL, so the whole field is stored encrypted and never shown again; the connections list shows only the name of each service and, for one on a server of your own, that server."
-msgstr ""
+msgstr "Yin'we eka ntila wun'wana na wun'wana, hi ndlela ya Apprise: tgram://bot-token/chat-id, ntfy://topic, discord://webhook-id/webhook-token, mailto://user:password@example.org, na yin'wana na yin'wana leyi Apprise yi yi xaxametaka. Swihundla swo nghena swi le ndzeni ka URL, hikwalaho ndhawu yo tata hinkwayo yi hlayisiwa yi sirheleriwile hi encryption naswona a ya ha kombisiwi nakambe; nxaxamelo wa swihlanganisi wu kombisa vito ra vukorhokeri byin'wana na byin'wana ntsena na, eka lebyi nga eka seva ya wena, seva yoleyo."
 
 #: src/postulo_apprise/notifier.py
 msgid "Postulo can reach you here"
-msgstr ""
+msgstr "Postulo yi nga ku fikelela laha"
 
 #: src/postulo_apprise/notifier.py
+#, fuzzy
 msgid "Send Postulo's notifications through Apprise to Telegram, ntfy, Discord, Matrix, Gotify, Pushover, Signal, email and well over a hundred other services. Each is named by one address, which holds its credential and is stored encrypted."
-msgstr ""
+msgstr "Rhumela switiviso swa Postulo hi ku tirhisa Apprise eka Telegram, ntfy, Discord, Matrix, Gotify, Pushover, Signal, imeyili na vukorhokeri byin'wana byo tlula dzana. Byin'wana na byin'wana byi vuriwa hi adirese yin'we, leyi khomaka xihundla xa byona xo nghena naswona yi hlayisiwa yi sirheleriwile hi encryption."
 
 #: src/postulo_apprise/notifier.py
-#, python-format
+#, fuzzy, python-format
 msgid "Switched off on this instance: %(services)s. An administrator can switch it on."
-msgstr ""
+msgstr "Swi timiwile eka nsimeko lowu: %(services)s. Mulawuri a nga swi lumeka."
 
 #: src/postulo_apprise/notifier.py
-#, python-format
+#, fuzzy, python-format
 msgid "The services did not answer within %(seconds)d seconds."
-msgstr ""
+msgstr "Vukorhokeri a byi hlamulangi ku nga si hela tisekondi ta %(seconds)d."
 
 #: src/postulo_apprise/notifier.py
+#, fuzzy
 msgid "Third-party notifications via Apprise"
-msgstr ""
+msgstr "Switiviso swa vanyiki van'wana hi ku tirhisa Apprise"
 
 #: src/postulo_apprise/notifier.py
 msgid "This is the test message from your Apprise connection. Reminders and captures will arrive the same way."
-msgstr ""
+msgstr "Leri i hungu ro ringeta ku suka eka xihlanganisi xa wena xa Apprise. Switsundzuxo na swinavetiso leswi phasiweke swi ta fika hi ndlela leyi fanaka."
